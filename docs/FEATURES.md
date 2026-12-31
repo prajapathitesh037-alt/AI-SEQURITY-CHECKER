@@ -1,0 +1,15 @@
+# AegisLab Features
+
+**AegisLab** (*"Understand Security. Eliminate Risk. Build Stronger Systems."*) unifies 11 defensive, analytical, and educational security modules:
+
+1. **Aegis Security Command Center (`dashboard.py`)**: Real-time posture summary, severity/category breakdown, audit risk trends, recent activity feed, and demonstration-data banners backed strictly by stored records.
+2. **RepoGuard AI (`repoguard.py`)**: Read-only local repository analyzer supporting Python (AST + pattern rules), JavaScript, TypeScript, Java, C, C++, PHP, and Go, plus SCA manifest parsing (`requirements.txt`, `package.json`, `go.mod`, `composer.json`), secret detection with automatic redaction, optional Semgrep/Gitleaks invocation when installed, finding deduplication, and JSON / SARIF 2.1.0 export.
+3. **AI Vulnerability Explainer (`explainer.py`)**: Multi-level (`beginner`, `intermediate`, `advanced`) and multi-language (`english`, `hinglish`, `hindi`) explanations grounded in confirmed code evidence vs theoretical considerations, with opt-in external LLM support.
+4. **Smart Remediation Assistant (`remediation.py`)**: Generates before/after secure code patches, regression tests, and checklists with a strict human-in-the-loop approval ledger (`pending` -> `accepted` / `rejected`). Never auto-commits, pushes, or alters production files.
+5. **Blue Team Intelligence (`blue_team.py`)**: Imports JSON/JSONL/syslog event records (or synthetic sample telemetry), builds timelines, correlates suspicious actors, generates Sigma YAML rules, and recommends strictly non-destructive defensive actions.
+6. **Security Knowledge Graph (`knowledge_graph.py`)**: Projects projects, source files, dependencies, CVEs, findings, CWE weaknesses, controls, and patches onto `decepticon_core.types.kg.KnowledgeGraph` with interactive zoom, search, and filtering.
+7. **CVE Intelligence (`cve_intel.py`)**: Reuses Decepticon's NVD/OSV/EPSS lookup & cache while clearly distinguishing external advisories from project-confirmed vulnerable dependencies.
+8. **Security Learning Academy (`academy.py`)**: 10 structured curriculum modules (Cybersecurity Fundamentals, Networking, Linux Security, Web App Security, OWASP Top 10, Secure Coding, Vulnerability Management, Defensive Security, Security Monitoring, MITRE ATT&CK), Mermaid diagrams, interactive quizzes with saved progress, and an English/Hinglish/Hindi AI Tutor.
+9. **Authorization & Scope Guardian (`scope_guardian.py`)**: Fail-closed scope enforcement reusing `decepticon_core.types.roe.MachineEnforcement` & `evaluate_target`, expiration checks, exclusion matching, and an isolated local training lab generator.
+10. **Professional Report Generator (`reports.py`)**: Executive & Technical styles in PDF 1.4, HTML, JSON, and SARIF 2.1.0 with automatic secret redaction.
+11. **Security History & Comparison (`history.py`)**: Compares baseline vs current audits for newly detected, resolved, recurring, and dependency changes, warning explicitly when scope or methodology differs.

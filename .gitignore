@@ -65,6 +65,7 @@ Thumbs.db
 
 # Node
 node_modules/
+.netlify/
 
 # etc
 sliver-py/

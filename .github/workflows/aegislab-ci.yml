@@ -1,0 +1,32 @@
+name: AegisLab Quality & Verification
+
+on:
+  push:
+    branches: ["feature/aegislab-security-workbench", "main"]
+  pull_request:
+
+jobs:
+  python-and-web:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Python dependencies
+        run: uv sync --dev --extra mcp
+      - name: Lint and typecheck AegisLab Python modules
+        run: |
+          uv run ruff check packages/decepticon/decepticon/aegislab packages/decepticon/tests/unit/aegislab
+          uv run basedpyright packages/decepticon/decepticon/aegislab
+      - name: Run AegisLab & Core unit tests
+        run: |
+          uv run pytest packages/decepticon-core/tests packages/decepticon/tests/unit/aegislab -q -m "not slow"
+      - name: Build and test AegisLab Web UI
+        run: |
+          npm ci
+          npm run build --workspace=@aegislab/web
+          npm run test --workspace=@aegislab/web

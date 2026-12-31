@@ -51,6 +51,7 @@ from uuid import uuid5
 from fastapi import FastAPI, HTTPException, Path
 from pydantic import BaseModel
 
+from decepticon.aegislab.api import get_aegislab_router
 from decepticon.graph_registry import _BUNDLE_TO_GRAPHS  # private, but stable: bundle->graphs map
 from decepticon.server.operator_contracts import router as operator_contract_router
 from decepticon_core.contracts.host_integration import get_host_integration
@@ -146,6 +147,7 @@ app = FastAPI(
     summary="Runtime activation/deactivation of agent bundles on the LangGraph platform.",
 )
 app.include_router(operator_contract_router)
+app.include_router(get_aegislab_router())
 for _host_router in get_host_integration().server_routes():
     app.include_router(_host_router)
 

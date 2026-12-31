@@ -123,6 +123,7 @@ openshell = ["openshell==0.1.11"]
 all = ["decepticon[neo4j,telemetry,mcp,blue,openshell]"]
 
 [project.scripts]
+aegislab = "decepticon.aegislab.cli:main"
 decepticon-cli = "decepticon.cli.__main__:main"
 decepticon-kg-health = "decepticon.tools.research.health:main"
 decepticon-mcp = "decepticon.mcp_server.__main__:main"

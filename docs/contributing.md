@@ -1,4 +1,21 @@
-# Contributing
+# Contributing to AegisLab & Upstream Decepticon
+
+## AegisLab Contribution Guidelines
+
+1. **Defensive & Educational Focus**: Contributions to `decepticon.aegislab` and `clients/aegislab-web` must support defensive analysis, remediation, monitoring, governance, or education. Do not add offensive exploitation, credential theft, evasion, or malware tooling.
+2. **Preserve Upstream Attribution**: Retain Apache-2.0 notices and references to `BitterSecurity/Decepticon`.
+3. **Read-Only & Human-Approval Defaults**: Scanners must default to read-only operation, and remediation features must require explicit human approval.
+4. **AegisLab Verification Gates**:
+   ```bash
+   uv run ruff check packages/decepticon/decepticon/aegislab packages/decepticon/tests/unit/aegislab
+   uv run basedpyright packages/decepticon/decepticon/aegislab
+   uv run pytest packages/decepticon/tests/unit/aegislab -q
+   npm run build --workspace=@aegislab/web
+   ```
+
+---
+
+# Contributing (Upstream Decepticon)
 
 For agents, skills, business workflows and client adapters, start with the
 [current extension contract](design/extension-contract.md).
