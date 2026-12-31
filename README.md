@@ -34,7 +34,13 @@ AegisLab empowers **cybersecurity students, software developers, security resear
 
 ---
 
-## Screenshots
+## Demo Video & Screenshots
+
+### Product & Workspace Walkthrough (22.7s MP4)
+
+<video src="https://github.com/prajapathitesh037-alt/AI-SEQURITY-CHECKER/raw/main/assets/demo/aegislab-walkthrough.mp4" width="820" controls></video>
+
+Direct video file: [assets/demo/aegislab-walkthrough.mp4](assets/demo/aegislab-walkthrough.mp4)
 
 ### Product Website — Hero & CLI Pipeline Preview
 ![AegisLab Hero](assets/screenshots/01-hero.png)
