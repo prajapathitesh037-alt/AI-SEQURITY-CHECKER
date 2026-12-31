@@ -9,6 +9,9 @@
 [![License](https://img.shields.io/badge/License-Apache--2.0-22d3ee.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.13%2B-10b981.svg)](pyproject.toml)
 [![Frontend](https://img.shields.io/badge/Web%20UI-React%2019%20%2B%20Vite-38bdf8.svg)](clients/aegislab-web/package.json)
+[![Live Demo](https://img.shields.io/badge/Live%20Website-Netlify-3b82f6.svg)](https://aegislab-security-workbench.netlify.app)
+
+**Live Website:** https://aegislab-security-workbench.netlify.app
 
 *AegisLab is a defensive and educational cybersecurity workbench built as a derivative platform incorporating and extending [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) (Apache-2.0).*
 
@@ -28,6 +31,35 @@ AegisLab empowers **cybersecurity students, software developers, security resear
 ---
 
 ## Feature Modules
+
+---
+
+## Screenshots
+
+### Product Website — Hero & CLI Pipeline Preview
+![AegisLab Hero](assets/screenshots/01-hero.png)
+
+### Interactive Product Experience (AI Analysis — Hinglish Mode)
+![AegisLab Interactive Demo](assets/screenshots/02-interactive-demo.png)
+
+### Guided Product Tour
+![AegisLab Guided Tour](assets/screenshots/03-guided-tour.png)
+
+### Security Intelligence (CVE, Knowledge Graph & Risk Prioritization)
+![AegisLab Security Intelligence](assets/screenshots/04-intelligence.png)
+
+### Cybersecurity Learning Academy
+![AegisLab Learning Academy](assets/screenshots/05-academy.png)
+
+### Authenticated Security Command Center (Local Workbench)
+![AegisLab Command Center](assets/screenshots/07-workspace-dashboard.png)
+
+### Workspace Sign-In
+![AegisLab Login](assets/screenshots/06-workspace-login.png)
+
+---
+
+## Feature Modules (Detail)
 
 | Module | Capability | Source |
 | --- | --- | --- |
